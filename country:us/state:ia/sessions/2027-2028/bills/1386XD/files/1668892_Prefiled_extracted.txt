@@ -1,0 +1,67 @@
+Title: 
+Official Title: 
+Source: versions - Prefiled
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SENATE/HOUSE FILE _____
+BY (PROPOSED DEPARTMENT OF
+HEALTH AND HUMAN SERVICES
+BILL)
+A BILL FOR
+1 An Act relating to the restructuring of the Medicaid home
+2 and community-based services waiver system by the department
+3 of health and human services, and including effective date
+4 provisions.
+5 BE IT ENACTED BY THE GENERAL ASSEMBLY OF THE STATE OF IOWA:
+TLSB 1386XD (4) 92
+ak/ko
+
+S.F./H.F. _____
+1 Section 1. MEDICAID WAIVER OR STATE PLAN AMENDMENT —— HOME
+2 AND COMMUNITY-BASED SERVICES WAIVER SYSTEM. The department of
+3 health and human services may implement a change to a Medicaid
+4 waiver or state plan amendment approved by, or submit a new
+5 request for a Medicaid waiver or state plan amendment to,
+6 the centers for Medicare and Medicaid services of the United
+7 States department of health and human services, to continue the
+8 phased-in restructuring of the current diagnosis-based system
+9 to an age and functional needs-aligned home and community-based
+10 services waiver system. The restructuring is known as the hope
+11 and opportunity in many environments or home project. Enactment
+12 of this Act shall satisfy the requirement, pursuant to section
+13 249A.59, of prior express approval by the general assembly of
+14 certain Medicaid waivers or state plan amendments.
+15 Sec. 2. EFFECTIVE DATE. This Act, being deemed of immediate
+16 importance, takes effect upon enactment.
+17 EXPLANATION
+18 The inclusion of this explanation does not constitute agreement with
+19 the explanation’s substance by the members of the general assembly.
+20 Under current law, the department of health and human services
+21 (HHS) is prohibited from implementing a federally approved
+22 change to, or submitting a new request for, a Medicaid waiver
+23 or state plan amendment that is not expenditure neutral or
+24 that expands Medicaid coverage to individuals or classes of
+25 individuals, unless expressly approved by the general assembly
+26 through legislation prior to implementation of the change or
+27 submission of the request.
+28 This bill acts as prior approval by the general assembly
+29 and authorizes HHS to implement a change to a Medicaid waiver
+30 or state plan amendment approved by, or submit a new request
+31 for a Medicaid waiver or state plan amendment to, the federal
+32 centers for Medicare and Medicaid services to continue the hope
+33 and opportunity in many environments (HOME) project. The HOME
+34 project is a multiphase restructuring of the diagnosis-based home
+35 and community-based services (HCBS) waiver system to an age and
+LSB 1386XD (4) 92
+-1- ak/ko 1/2
+
+S.F./H.F. _____
+1 functional needs-aligned HCBS waiver system.
+2 The bill takes effect upon enactment.
+LSB 1386XD (4) 92
+-2- ak/ko 2/2

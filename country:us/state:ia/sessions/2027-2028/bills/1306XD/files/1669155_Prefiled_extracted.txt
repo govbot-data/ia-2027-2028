@@ -1,0 +1,365 @@
+Title: 
+Official Title: 
+Source: versions - Prefiled
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SENATE/HOUSE FILE _____
+BY (PROPOSED SECRETARY OF STATE
+BILL)
+A BILL FOR
+1 An Act relating to the regulation of elections.
+2 BE IT ENACTED BY THE GENERAL ASSEMBLY OF THE STATE OF IOWA:
+TLSB 1306XD (5) 92
+ss/ns
+
+S.F./H.F. _____
+1 DIVISION I
+2 CONDUCT OF ELECTIONS
+3 Section 1. Section 39A.7, subsection 1, Code 2027, is amended
+4 to read as follows:
+5 1. The county sheriff, or other law enforcement agency
+6 with jurisdiction, shall investigate allegations of election
+7 misconduct reported to the attorney general. The attorney
+8 general shall review and evaluate referrals of election
+9 misconduct reported to the attorney general by any appropriate
+10 law enforcement agency to determine whether to pursue criminal
+11 charges. Election misconduct by an election official shall also
+12 be investigated by law enforcement and reviewed by the attorney
+13 general for prosecution under chapter 721. The attorney general
+14 shall report to the state commissioner referrals of election
+15 misconduct upon receipt and when deciding whether to pursue
+16 charges.
+17 Sec. 2. Section 39A.8, Code 2027, is amended to read as
+18 follows:
+19 39A.8 Investigation of election officials —— notification.
+20 A law enforcement agency or other entity of the state or a
+21 political subdivision of the state that conducts an investigation
+22 of an election, the actions of election officials, or election
+23 misconduct shall immediately notify the state commissioner,
+24 except that the governor shall immediately be notified of an
+25 investigation of the state commissioner. Information received
+26 by the state commissioner or governor pursuant to this section
+27 shall be considered a confidential record pursuant to section
+28 22.7 until the conclusion of the investigation.
+29 Sec. 3. Section 44.6, Code 2027, is amended to read as
+30 follows:
+31 44.6 Hearing before state commissioner.
+32 Objections filed with the state commissioner shall be
+33 considered by the secretary of state , a nd auditor of state,
+34 and attorney general, and a majority decision shall be final.
+35 However, if the objection is to the certificate of nomination of
+LSB 1306XD (5) 92
+-1- ss/ns 1/9
+
+S.F./H.F. _____
+1 one or more of the above named officers, the officer or officers
+2 objected to shall not pass upon the objection, but their places
+3 shall be filled, respectively, by the treasurer of state, t he
+4 governor, and the secretary of agriculture , and the lieutenant
+5 governor for the hearing . Objections relating to incorrect or
+6 incomplete information for information that is required under
+7 section 44.3 shall be sustained.
+8 Sec. 4. Section 47.1, subsection 7, Code 2027, is amended to
+9 read as follows:
+10 7. The state commissioner may share information a county
+11 provides to an appropriate government agency to safeguard against
+12 cybersecurity or physical threats. A county commissioner of
+13 elections shall notify the state commissioner when the county
+14 commissioner’s office is involved in physical or cybersecurity
+15 assessments performed by a federal or state agency or other
+16 entity. The department of management’s division of information
+17 technology, or a successor entity, shall immediately inform the
+18 state commissioner upon becoming aware of a security incident
+19 affecting a county.
+20 Sec. 5. Section 47.7, subsection 2, paragraph f, Code 2027,
+21 is amended to read as follows:
+22 f. The state registrar shall, in the first quarter of
+23 each calendar year, conduct a verification of all voters in
+24 the statewide voter registration file, which shall include
+25 cross-referencing the records in the statewide voter registration
+26 file with similar records maintained by other states. The state
+27 registrar of voters shall cancel the registration of a voter
+28 found to be ineligible pursuant to section 48A.30. The state
+29 registrar shall submit a report to the general assembly by April
+30 30 of each year regarding the number of voter registrations
+31 canceled pursuant to this paragraph between April 1 of the
+32 previous year and March 31 of the year in which the report is
+33 submitted. The state registrar shall also publish this report on
+34 the internet site of the state registrar.
+35 Sec. 6. Section 48A.30, subsection 2, Code 2027, is amended
+LSB 1306XD (5) 92
+-2- ss/ns 2/9
+
+S.F./H.F. _____
+1 to read as follows:
+2 2. When a registration is canceled pursuant to subsection 1,
+3 paragraph “d”, “e”, “g”, o r “h”, or “i”, the commissioner shall
+4 send a notice of the cancellation to the registered voter.
+5 Sec. 7. Section 49.13, subsection 1, Code 2027, is amended to
+6 read as follows:
+7 1. The membership of each precinct election board shall
+8 be appointed by the commissioner, not less than fifteen days
+9 before each election held in the precinct, from the election
+10 board panel drawn up as provided in section 49.15. Precinct
+11 election officials shall be registered voters of the county,
+12 or other political subdivision within which precincts have been
+13 merged across county lines pursuant to section 49.11, subsection
+14 3, paragraph “a”, in which they are appointed. Preference
+15 shall be given to appointment of residents of a precinct to
+16 serve as precinct election officials for that precinct, but
+17 the commissioner may appoint other residents of the county
+18 where necessary. The commissioner may appoint members of the
+19 commissioner’s staff who are registered voters of another county
+20 to serve as precinct election officials if there are no other
+21 trained precinct election officials available.
+22 Sec. 8. Section 49.104, subsection 1, Code 2027, is amended
+23 by adding the following new paragraph:
+24 NEW PARAGRAPH. i. Any number of persons not exceeding three
+25 at a time appointed as federally authorized observers and
+26 monitors.
+27 Sec. 9. Section 50.15A, subsection 1, Code 2027, is amended
+28 to read as follows:
+29 1. In order to provide the public with an early source of
+30 election results before the official canvass of votes, the state
+31 commissioner of elections, in cooperation with the commissioners
+32 of elections, shall conduct an unofficial canvass of election
+33 results following the closing of the polls on the day of a
+34 regular city election, regular school election, primary election,
+35 or general election, or any other election at the discretion
+LSB 1306XD (5) 92
+-3- ss/ns 3/9
+
+S.F./H.F. _____
+1 of the state commissioner. The unofficial canvass shall report
+2 election results for national offices, statewide offices, the
+3 office of state representative, the office of state senator, and
+4 other offices or public measures at the discretion of the state
+5 commissioner of elections. The unofficial canvass shall also
+6 report the total number of ballots cast at the reported election.
+7 The commissioner of elections shall transmit the results of an
+8 unofficial canvass to the state commissioner of elections prior
+9 to posting the results publicly or transmitting the results to
+10 any other person.
+11 Sec. 10. Section 50.48, subsection 1, paragraph b, Code 2027,
+12 is amended to read as follows:
+13 b. Immediately upon receipt of a request for a recount, the
+14 commissioner shall send a copy of the request to the apparent
+15 winner by certified mail. The commissioner shall also attempt
+16 to contact the apparent winner by telephone. If the apparent
+17 winner cannot be reached within four days, the chairperson of
+18 the political party or organization which nominated the apparent
+19 winner shall be contacted and shall act on behalf of the apparent
+20 winner, if necessary. For candidates for state or federal
+21 offices, the chairperson of the state party shall be contacted.
+22 For candidates for county offices, the county chairperson of the
+23 party shall be contacted. The commissioner shall notify the
+24 state commissioner of all recount requests for votes cast for the
+25 election or nomination of a candidate for a local office.
+26 DIVISION II
+27 COUNTY AND STATE COMMISSIONERS OF ELECTIONS
+28 Sec. 11. Section 49.11, subsection 3, paragraph d, unnumbered
+29 paragraph 1, Code 2027, is amended to read as follows:
+30 Consolidate precincts for any election under any of the
+31 following circumstances, other than precincts that have been
+32 divided pursuant to paragraph “c” during the same election:
+33 Sec. 12. Section 49.18, Code 2027, is amended to read as
+34 follows:
+35 49.18 Vacancies occurring on election day.
+LSB 1306XD (5) 92
+-4- ss/ns 4/9
+
+S.F./H.F. _____
+1 If, at the opening of the polls in any precinct, there s hall
+2 be is a vacancy in the office of the precinct election official,
+3 the vacancy shall be filled by the commissioner o r, with the
+4 commissioner’s approval and for that election only by the members
+5 of the board present, with consideration being given to the
+6 political party affiliation of the person appointed if necessary
+7 in order to comply with the requirements of sections 49.12 and
+8 49.13.
+9 Sec. 13. Section 50.12, Code 2027, is amended to read as
+10 follows:
+11 50.12 Return and preservation of ballots.
+12 Immediately after making the proclamation, and before
+13 separating, the board members of each precinct in which votes
+14 have been received by paper ballot shall enclose in an envelope
+15 or other container all ballots which have been counted by them,
+16 except those endorsed “Rejected as double”, “Defective”, or
+17 “Objected to”, and securely seal the envelope. The signatures
+18 of all board members of the precinct shall be placed across
+19 the seal or the opening of the container so that it cannot
+20 be opened without breaking the seal. The precinct election
+21 officials shall return all the ballots to the commissioner, who
+22 shall carefully preserve them for twenty-two months. The sealed
+23 packages containing voted ballots shall be opened only for an
+24 official recount authorized by section 50.48 , or 50.49, o r 50.50,
+25 for an election contest held pursuant to chapters 57 through 62,
+26 to conduct an audit pursuant to section 50.50 or 50.51, or to
+27 destroy the ballots pursuant to section 50.19.
+28 Sec. 14. Section 50.48, subsection 3, paragraph b, Code 2027,
+29 is amended to read as follows:
+30 b. The ballots shall be resealed by the recount board before
+31 adjournment and shall be preserved as required by section 50.12.
+32 At the conclusion of the recount, the recount board shall make
+33 and file with the commissioner a written report of its findings,
+34 which shall be signed by a t least two-thirds a majority of the
+35 members of the recount board. The recount board shall complete
+LSB 1306XD (5) 92
+-5- ss/ns 5/9
+
+S.F./H.F. _____
+1 the recount and file its report not later than the eighteenth day
+2 following the commissioner’s receipt of a request for the recount
+3 of the election in question.
+4 Sec. 15. Section 50.51, subsection 3, paragraph a, Code 2027,
+5 is amended to read as follows:
+6 a. The commissioner may order an administrative recount audit
+7 pursuant to section 50.50 if the commissioner determines the
+8 results of an audit require an administrative r ecount audit .
+9 Sec. 16. Section 53.20, subsection 2, paragraph a, Code 2027,
+10 is amended to read as follows:
+11 a. Results from the special precinct shall be reported
+12 separately from the results of the ballots cast at the polls on
+13 election day. The commissioner shall, for primary and general
+14 elections, also report the results of the special precinct by
+15 the resident precincts of the voters who cast absentee and
+16 provisional ballots. For all other elections, the commissioner
+17 may report the results of the special precinct by the resident
+18 precincts of the voters who cast absentee and provisional
+19 ballots, or may report the absentee results as a single precinct.
+20 DIVISION III
+21 ABSENTEE BALLOTS
+22 Sec. 17. Section 53.2, subsection 2, paragraph d, Code 2027,
+23 is amended to read as follows:
+24 d. ( 1) N o Except as otherwise provided in this paragraph, an
+25 absentee ballot application shall not be provided to a registered
+26 voter with any field prefilled, except that the .
+27 (2) The a bsentee ballot application for any voter may have
+28 the fields for the type and date of the election prefilled.
+29 (3) The commissioner may prefill an absentee ballot
+30 application for a voter voting absentee in person, except for
+31 the voter’s driver’s license number, nonoperator identification
+32 number, or four-digit personal identification number.
+33 Sec. 18. Section 53.8, subsection 1, paragraph a, unnumbered
+34 paragraph 1, Code 2027, is amended to read as follows:
+35 Upon receipt of an application for an absentee ballot and
+LSB 1306XD (5) 92
+-6- ss/ns 6/9
+
+S.F./H.F. _____
+1 immediately after the absentee ballots are printed, but not
+2 more than t wenty twenty-five days before the election, the
+3 commissioner shall mail an absentee ballot to the applicant
+4 within twenty-four hours, except as otherwise provided in
+5 subsection 3. The absentee ballot shall be sent to the
+6 registered voter by one of the following methods:
+7 Sec. 19. Section 53.19, Code 2027, is amended by adding the
+8 following new subsection:
+9 NEW SUBSECTION. 4. The commissioner shall reconcile each
+10 election’s absentee ballots each day during the absentee voting
+11 period.
+12 Sec. 20. Section 53.40, subsection 2, Code 2027, is amended
+13 to read as follows:
+14 2. The commissioner shall immediately on the forty-fifth day
+15 prior to the particular election transmit ballots to the voter
+16 by mail, electronic transmission, or otherwise, postage prepaid,
+17 as directed by the state commissioner, requests for which are in
+18 the commissioner’s hands at that time, and thereafter so transmit
+19 ballots immediately upon receipt of requests. A request for
+20 ballot for the primary election which does not state the party
+21 affiliation of the voter making the request is void and of no
+22 effect. A request which does not show that the person for whom
+23 a ballot is requested will be a qualified voter in the precinct
+24 in which the ballot is to be cast on the day of the election for
+25 which the ballot is requested, shall not be honored. However,
+26 a request which states the age and the city, including street
+27 address, and county where the voter resides is sufficient to show
+28 that the person is a qualified voter. A request by the voter
+29 containing substantially the information required is sufficient.
+30 EXPLANATION
+31 The inclusion of this explanation does not constitute agreement with
+32 the explanation’s substance by the members of the general assembly.
+33 This bill relates to the regulation of elections. The bill is
+34 organized by divisions.
+35 DIVISION I —— CONDUCT OF ELECTIONS. The bill requires the
+LSB 1306XD (5) 92
+-7- ss/ns 7/9
+
+S.F./H.F. _____
+1 attorney general to review and evaluate referrals of election
+2 misconduct to determine whether to pursue criminal charges and
+3 to inform the state commissioner of elections upon receipt of
+4 a referral and when deciding whether to pursue charges. The
+5 bill exempts information received by the state commissioner of
+6 elections or the governor during the course of an investigation
+7 of an election official from disclosure as a public record until
+8 the conclusion of the investigation.
+9 The bill removes the governor as an alternate member to
+10 replace the auditor of state on a panel to hear objections filed
+11 against nominations by nonparty political organizations, makes
+12 the secretary of agriculture the alternate member to replace
+13 the auditor of state, and adds the lieutenant governor as an
+14 alternate member to replace the attorney general.
+15 The bill requires the department of management’s division
+16 of information technology to immediately inform the state
+17 commissioner of elections upon becoming aware of a security
+18 incident affecting a county.
+19 The bill specifies a range of dates to be covered by the
+20 annual report of the state registrar of voters to the general
+21 assembly regarding certain cancellations of voter registrations.
+22 The bill requires the county commissioner of elections to inform
+23 a registered voter when that voter’s registration is canceled
+24 because it has been designated as incomplete, pending, or
+25 unconfirmed for 90 days.
+26 The bill allows a county commissioner of elections to appoint
+27 members of the commissioner’s staff who are registered voters of
+28 another county to serve as precinct election officials if there
+29 are no other trained precinct election officials available. The
+30 bill also allows up to three persons at a time who have been
+31 appointed as federally authorized observers and monitors to be
+32 present at and in the immediate vicinity of polling places.
+33 The bill requires a county commissioner of elections to
+34 transmit the results of an unofficial canvass to the state
+35 commissioner of elections prior to transmitting them to any other
+LSB 1306XD (5) 92
+-8- ss/ns 8/9
+
+S.F./H.F. _____
+1 person and to inform the state commissioner of elections of
+2 recount requests for local elections.
+3 DIVISION II —— COUNTY AND STATE COMMISSIONERS OF ELECTIONS.
+4 The bill prohibits a county commissioner of elections from
+5 consolidating election precincts that were divided during the
+6 same election, removes the authority of a precinct election board
+7 to fill a vacancy in the office of precinct election official
+8 with the approval of the county commissioner of elections,
+9 and requires a report of a recount board filed with a county
+10 commissioner of elections to be signed by a majority of the
+11 members of the board, rather than two-thirds of the members.
+12 The bill changes references to certain administrative actions
+13 taken by the state commissioner of elections from “administrative
+14 recount” to “administrative audit” to be consistent with current
+15 law. The bill requires county commissioners of elections to
+16 report, for primary elections, results of a special precinct
+17 by the resident precincts of the voters who cast absentee and
+18 provisional ballots.
+19 DIVISION III —— ABSENTEE BALLOTS. The bill allows a
+20 county commissioner of elections to prefill an absentee ballot
+21 application for a voter voting absentee in person, except for
+22 the voter’s driver’s license number, nonoperator’s identification
+23 card number, or four-digit personal identification number;
+24 allows a county commissioner of elections to mail absentee
+25 ballots beginning 25 days before an election rather than 20
+26 days; requires a county commissioner of elections to reconcile
+27 each election’s absentee ballots each day during the absentee
+28 voting period; and allows a county commissioner of elections to
+29 transmit ballots electronically to absentee voters voting under
+30 the provisions of the federal Uniformed and Overseas Citizens
+31 Absentee Voting Act.
+LSB 1306XD (5) 92
+-9- ss/ns 9/9

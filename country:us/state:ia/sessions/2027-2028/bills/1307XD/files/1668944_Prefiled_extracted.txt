@@ -1,0 +1,50 @@
+Title: 
+Official Title: 
+Source: versions - Prefiled
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SENATE/HOUSE FILE _____
+BY (PROPOSED SECRETARY OF STATE
+BILL)
+A BILL FOR
+1 An Act relating to eligibility requirements for the address
+2 confidentiality program.
+3 BE IT ENACTED BY THE GENERAL ASSEMBLY OF THE STATE OF IOWA:
+TLSB 1307XD (6) 92
+sc/ns
+
+S.F./H.F. _____
+1 Section 1. Section 9E.2, subsection 6, Code 2027, is amended
+2 by adding the following new paragraph:
+3 NEW PARAGRAPH. 0b. “Eligible person” includes a law
+4 enforcement officer employed in the state who is not a resident
+5 of the state.
+6 Sec. 2. Section 9E.6, Code 2027, is amended by adding the
+7 following new subsection:
+8 NEW SUBSECTION. 4. This section does not apply to
+9 nonresident program participants as described in section 9E.2,
+10 subsection 6, paragraph “0b”.
+11 EXPLANATION
+12 The inclusion of this explanation does not constitute agreement with
+13 the explanation’s substance by the members of the general assembly.
+14 Under current law, a resident of the state who is a currently
+15 active or retired peace officer, civilian employee of a law
+16 enforcement agency, or a spouse or child of such a person, is
+17 eligible for the address confidentiality program (ACP). This
+18 bill expands eligibility for the ACP to include law enforcement
+19 officers who are not residents of the state but are employed in
+20 the state.
+21 Code section 9E.6 sets forth a process for an ACP participant
+22 who is an eligible elector to register to vote, and for an
+23 ACP participant who is otherwise eligible to vote to register
+24 as an absentee voter. Nonresidents are generally not eligible
+25 electors, with certain exceptions (Code sections 48A.5 and
+26 48A.5A). The bill specifies that Code section 9E.6 does not
+27 apply to nonresidents eligible for the ACP under the bill.
+LSB 1307XD (6) 92
+-1- sc/ns 1/1

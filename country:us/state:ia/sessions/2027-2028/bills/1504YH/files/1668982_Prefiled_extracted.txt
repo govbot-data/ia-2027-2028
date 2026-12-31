@@ -1,0 +1,70 @@
+Title: 
+Official Title: 
+Source: versions - Prefiled
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HOUSE FILE _____
+BY COLLINS
+A BILL FOR
+1 An Act relating to a veterans tuition election program for
+2 eligible veterans attending the Iowa law enforcement academy’s
+3 basic training course.
+4 BE IT ENACTED BY THE GENERAL ASSEMBLY OF THE STATE OF IOWA:
+TLSB 1504YH (2) 92
+kh/ns
+
+H.F. _____
+1 Section 1. NEW SECTION. 80B.11I Veterans tuition election
+2 program.
+3 1. A veterans tuition election program is established within
+4 the academy for candidates attending the basic training course
+5 of the academy who are eligible to receive education benefits
+6 under the federal Post-9/11 Veterans Educational Assistance Act
+7 of 2008, 38 U.S.C. §3301 et seq., as amended. The academy
+8 shall administer the program in coordination with the Iowa state
+9 approving agency of the department of education.
+10 2. A candidate who elects to participate in the program may
+11 be charged an amount up to the total cost of the basic training
+12 course for the purpose of utilizing federal veterans education
+13 benefits.
+14 3. Any amount paid to the academy through federal veterans
+15 education benefits on behalf of a participating candidate shall
+16 proportionally reduce the cost of the basic training course
+17 otherwise payable as required by section 80B.11B by the state,
+18 sponsoring entity, or candidate, as applicable.
+19 4. Participation in the veterans tuition election program
+20 is voluntary and shall not be a condition of employment,
+21 sponsorship, or admission to the academy.
+22 EXPLANATION
+23 The inclusion of this explanation does not constitute agreement with
+24 the explanation’s substance by the members of the general assembly.
+25 Current law under Code section 80B.11B(4) requires the Iowa
+26 law enforcement academy’s (ILEA) courses of study and training
+27 programs to meet the requirements of nondegree programs under
+28 the federal Post-9/11 Veterans Educational Assistance Act of 2008
+29 (federal law), allowing eligible veterans attending ILEA programs
+30 to have the cost paid by the United States department of veterans
+31 affairs.
+32 This bill establishes a veterans tuition election program
+33 for any candidate attending ILEA’s basic training course who is
+34 eligible to receive education benefits under the federal law.
+35 The bill requires ILEA to administer the program in coordination
+LSB 1504YH (2) 92
+-1- kh/ns 1/2
+
+H.F. _____
+1 with the Iowa state approving agency of the department of
+2 education. The bill provides that any amount paid to ILEA
+3 through federal veterans education benefits on behalf of a
+4 participating candidate shall proportionally reduce the cost
+5 of the basic training course otherwise payable by the state,
+6 sponsoring entity, or candidate, as applicable. Participation in
+7 the veterans tuition election program is voluntary and shall not
+8 be a condition of employment, sponsorship, or admission.
+LSB 1504YH (2) 92
+-2- kh/ns 2/2

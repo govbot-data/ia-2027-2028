@@ -1,0 +1,74 @@
+Title: 
+Official Title: 
+Source: versions - Prefiled
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HOUSE FILE _____
+BY COLLINS
+A BILL FOR
+1 An Act relating to harassment of public officers or employees,
+2 and making penalties applicable.
+3 BE IT ENACTED BY THE GENERAL ASSEMBLY OF THE STATE OF IOWA:
+TLSB 1143YH (4) 92
+kh/ns
+
+H.F. _____
+1 Section 1. Section 718.4, Code 2027, is amended to read as
+2 follows:
+3 718.4 Harassment of public officers a nd or employees.
+4 1. A ny A person who willfully intentionally, deliberately,
+5 and knowingly prevents or attempts to prevent a ny , interferes
+6 with or attempts to interfere with, or hinders or attempts to
+7 hinder a public officer or employee, including but not limited
+8 to a peace officer, from performing the officer’s or employee’s
+9 official duty commits a simple misdemeanor.
+10 2. A person does not violate this section solely by engaging
+11 in speech or expression protected by the Constitution of the
+12 United States or the Constitution of the State of Iowa.
+13 3. As used in this section:
+14 a. “Hinder” includes but is not limited to entering a public
+15 officer’s or employee’s personal space in a threatening, irate,
+16 agitated, or angry manner such that the officer or employee feels
+17 threatened by the conduct.
+18 b. “Official duty” includes but is not limited to conducting
+19 a lawful investigation.
+20 EXPLANATION
+21 The inclusion of this explanation does not constitute agreement with
+22 the explanation’s substance by the members of the general assembly.
+23 This bill relates to the criminal offense of harassment of
+24 public officers or employees under Code section 718.4. Under
+25 current law, a person commits a simple misdemeanor if the person
+26 willfully prevents or attempts to prevent any public officer or
+27 employee from performing the officer’s or employee’s duty.
+28 The bill specifies that the prohibited conduct includes
+29 intentionally, deliberately, and knowingly interfering with or
+30 attempting to interfere with, or hindering or attempting to
+31 hinder, a public officer or employee from performing the
+32 officer’s or employee’s official duty. The bill further
+33 specifies that “public officer or employee” includes peace
+34 officers, “hinder” includes but is not limited to entering a
+35 public officer’s or employee’s personal space in a threatening,
+LSB 1143YH (4) 92
+-1- kh/ns 1/2
+
+H.F. _____
+1 irate, agitated, or angry manner such that the officer or
+2 employee feels threatened by the conduct, and “official duty”
+3 includes but is not limited to conducting a lawful investigation.
+4 The bill provides that a person does not violate Code section
+5 718.4 solely by engaging in speech or expression protected by
+6 the Constitution of the United States or the Constitution of the
+7 State of Iowa.
+8 The bill substantially codifies the analysis, and the facts
+9 on which it was based, of the supreme court of Iowa in State
+10 v. Bower, 725 N.W.2d 435 (Iowa 2006), in determining that Code
+11 section 718.4 was constitutional.
+12 A simple misdemeanor is punishable by confinement for no more
+13 than 30 days and a fine of at least $105 but not more than $855.
+LSB 1143YH (4) 92
+-2- kh/ns 2/2
